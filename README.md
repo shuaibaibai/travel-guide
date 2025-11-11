@@ -97,11 +97,57 @@
    # 推送到Gitee
    git push -u origin master
    ```
-5. 在Gitee仓库页面，点击 "服务" -> "Gitee Pages"
-6. 在构建页面选择 `master` 分支，并点击 "启动服务"
-7. 稍等片刻，您将获得一个类似 `https://yourusername.gitee.io/travel-guide` 的访问地址
 
-### 5. 腾讯云COS + CDN (国内访问快)
+**找不到Gitee Pages选项的解决方案**：
+
+如果您在Gitee仓库服务中只看到了"gitee scan"而没有Gitee Pages选项，请尝试以下方法：
+
+#### 方法一：标准路径
+1. 进入您的Gitee仓库页面
+2. 点击顶部导航栏中的"服务"下拉菜单
+3. 查找并点击"Gitee Pages"
+
+#### 方法二：新版Gitee界面
+1. 进入您的Gitee仓库页面
+2. 点击右侧的"管理"按钮
+3. 在左侧导航菜单中查找"网站服务"
+4. 点击"Gitee Pages"
+
+#### 方法三：直接访问URL
+如果以上方法都找不到，您可以尝试直接访问Gitee Pages配置页面：
+```
+https://gitee.com/yourusername/仓库名/pages
+```
+（将URL中的用户名和仓库名替换为您实际的信息）
+
+#### 配置步骤：
+1. 选择分支为"master"
+2. 选择目录为"根目录"
+3. 点击"启动服务"
+4. 稍等片刻，您将获得一个类似 `https://yourusername.gitee.io/travel-guide` 的访问地址
+
+### 5. 本地预览方案
+
+如果您暂时无法使用在线托管服务，可以使用以下方法在本地预览网站：
+
+1. **使用浏览器直接打开**：
+   - 在文件管理器中找到`index.html`文件
+   - 双击打开，浏览器会直接加载并显示网站
+
+2. **使用VS Code的Live Server插件**：
+   - 在VS Code中安装Live Server插件
+   - 打开项目文件夹
+   - 右键点击`index.html`文件，选择"Open with Live Server"
+
+3. **使用Python简易服务器**：
+   - 打开命令行工具
+   - 导航到项目文件夹
+   - 运行命令：
+     - Python 2.x: `python -m SimpleHTTPServer 8000`
+     - Python 3.x: `python -m http.server 8000`
+   - 在浏览器中访问 `http://localhost:8000`
+
+### 6. 腾讯云COS + CDN (国内访问快)
 
 **优点**：国内访问速度快、稳定性好
 
