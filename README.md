@@ -32,6 +32,7 @@
 **优点**：免费、简单、无需信用卡
 
 **步骤**：
+
 1. 注册或登录 [GitHub](https://github.com)
 2. 创建一个新的仓库（仓库名可以是 `travel-guide`）
 3. 克隆仓库到本地：`git clone https://github.com/yourusername/travel-guide.git`
@@ -51,6 +52,7 @@
 **优点**：部署速度快、支持自定义域名、自动HTTPS
 
 **步骤**：
+
 1. 注册或登录 [Vercel](https://vercel.com)
 2. 点击 "New Project"
 3. 选择 "Import Git Repository" 并连接您的GitHub账户
@@ -63,6 +65,7 @@
 **优点**：免费、支持自定义域名、部署预览
 
 **步骤**：
+
 1. 注册或登录 [Netlify](https://www.netlify.com)
 2. 点击 "New site from Git"
 3. 选择 "GitHub" 并授权访问您的仓库
@@ -75,6 +78,7 @@
 **优点**：国内访问速度快、免费、操作简单
 
 **步骤**：
+
 1. 注册或登录 [Gitee](https://gitee.com)
 2. 创建一个新的仓库（建议仓库名：`travel-guide`）
 3. 进入 `d:\myAI\travel-guide` 目录
@@ -82,18 +86,18 @@
    ```bash
    # 初始化Git仓库
    git init
-   
+
    # 添加远程仓库（请将yourusername替换为您的Gitee用户名）
    git remote add origin https://gitee.com/yourusername/travel-guide.git
-   
+
    # 添加所有文件
    git add .
-   
+
    # 提交更改
    git config --global user.email "your@email.com"
    git config --global user.name "Your Name"
    git commit -m "初始化旅行攻略项目"
-   
+
    # 推送到Gitee
    git push -u origin master
    ```
@@ -103,24 +107,30 @@
 如果您在Gitee仓库服务中只看到了"gitee scan"而没有Gitee Pages选项，请尝试以下方法：
 
 #### 方法一：标准路径
+
 1. 进入您的Gitee仓库页面
 2. 点击顶部导航栏中的"服务"下拉菜单
 3. 查找并点击"Gitee Pages"
 
 #### 方法二：新版Gitee界面
+
 1. 进入您的Gitee仓库页面
 2. 点击右侧的"管理"按钮
 3. 在左侧导航菜单中查找"网站服务"
 4. 点击"Gitee Pages"
 
 #### 方法三：直接访问URL
+
 如果以上方法都找不到，您可以尝试直接访问Gitee Pages配置页面：
+
 ```
 https://gitee.com/yourusername/仓库名/pages
 ```
+
 （将URL中的用户名和仓库名替换为您实际的信息）
 
 #### 配置步骤：
+
 1. 选择分支为"master"
 2. 选择目录为"根目录"
 3. 点击"启动服务"
@@ -131,15 +141,16 @@ https://gitee.com/yourusername/仓库名/pages
 如果您暂时无法使用在线托管服务，可以使用以下方法在本地预览网站：
 
 1. **使用浏览器直接打开**：
-   - 在文件管理器中找到`index.html`文件
-   - 双击打开，浏览器会直接加载并显示网站
 
+   - 在文件管理器中找到 `index.html`文件
+   - 双击打开，浏览器会直接加载并显示网站
 2. **使用VS Code的Live Server插件**：
+
    - 在VS Code中安装Live Server插件
    - 打开项目文件夹
-   - 右键点击`index.html`文件，选择"Open with Live Server"
-
+   - 右键点击 `index.html`文件，选择"Open with Live Server"
 3. **使用Python简易服务器**：
+
    - 打开命令行工具
    - 导航到项目文件夹
    - 运行命令：
@@ -152,6 +163,7 @@ https://gitee.com/yourusername/仓库名/pages
 **优点**：国内访问速度快、稳定性好
 
 **步骤**：
+
 1. 注册或登录 [腾讯云](https://cloud.tencent.com)
 2. 开通对象存储(COS)服务
 3. 创建一个存储桶，设置为 "公有读私有写"

@@ -100,8 +100,8 @@ window.addEventListener('DOMContentLoaded', function() {
     // 创建驾车路线规划
     AMap.plugin(['AMap.Driving'], function() {
         // 为每天的行程创建不同的路线
-        var day1Points = [locations[0].position, locations[2].position, locations[3].position, locations[1].position];
-        var day2Points = [locations[1].position, locations[4].position, locations[6].position, locations[5].position, locations[0].position];
+        var day1Points = [locations[0].position, locations[1].position, locations[2].position, locations[1].position]; // 第一天：嘉兴 → 安吉 → 中国竹乡国家森林公园 → 安吉住宿
+        var day2Points = [locations[1].position, locations[5].position, locations[6].position, locations[0].position]; // 第二天：安吉 → 良渚 → 良渚古城遗址公园 → 返回嘉兴
         
         // 第一天行程路线 - 使用绿色
         createDrivingRoute(day1Points, '#4CAF50', '第一天路线');
